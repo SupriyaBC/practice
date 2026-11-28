@@ -1,0 +1,50 @@
+services:
+  ml-model-evaluator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ml-model-evaluator
+    ports:
+      - "8000:8000"
+    
+    environment:
+      REDIS_URL: redis://redis-app:6379/0
+
+    depends_on:
+      - redis-app 
+    
+    restart: unless-stopped
+
+  redis-app:
+    image: redis:7-alpine
+
+    container_name: redis-app
+
+    ports:
+      - "6379:6379"
+
+    volumes:
+      - redis_app_data:/data
+
+    command: redis-server --appendonly yes
+
+    restart: unless-stopped
+
+  
+  redis-test:
+    image: redis:7-alpine
+
+    container_name: redis-test
+
+    ports:
+      - "6380:6379"
+
+    command: redis-server --appendonly no
+
+    restart: unless-stopped
+
+
+volumes:
+  redis_app_data:
+
+
