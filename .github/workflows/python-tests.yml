@@ -65,7 +65,7 @@ jobs:
         env: 
           REDIS_HOST: localhost
           REDIS_PORT: 6379
-        run: pytest -v
+        run: python -m pytest -v journey/day_10/tests/
 
 
         
