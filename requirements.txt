@@ -1,1 +1,6 @@
 pytest
+fastapi
+uvicorn
+redis
+pytest
+httpx
