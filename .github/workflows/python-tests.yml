@@ -63,9 +63,8 @@ jobs:
           pip install pytest httpx
       
       - name: Run automated tests
-        env: 
-          REDIS_HOST: localhost
-          REDIS_PORT: 6379
+        env:
+          REDIS_URL: redis://localhost:6379/0   
         working-directory: journey/day_10
         run: python -m pytest -v tests/
 
