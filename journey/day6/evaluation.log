@@ -1,0 +1,7 @@
+2026-10-29 13:29:46,675 - INFO - model evaluation started
+2026-10-29 13:29:46,675 - INFO - Model_A PASSED: accuracy=0.92, latency=120 ms
+2026-10-29 13:29:46,675 - WARNING - Model_B FAILED: Accuracy must be between 0 and 1
+2026-10-29 13:29:46,676 - WARNING - Model_C FAILED: Accuracy is below the minimum, Latency is outside the allowed range
+2026-10-29 13:29:46,676 - INFO - Model_D PASSED: accuracy=0.98, latency=150 ms
+2026-10-29 13:29:46,676 - INFO - Release candidate selected: Model_D
+2026-10-29 13:29:46,676 - INFO - Model evaluation completed

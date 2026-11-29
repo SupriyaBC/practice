@@ -54,7 +54,6 @@ skills ={}
 
 numbers = ["5", "-6", "78"]
 
-
 def find_max(numbers):
     largest = int(numbers[0])
 
@@ -68,3 +67,4 @@ def find_max(numbers):
 result = find_max(numbers)
 
 print(result)        
+
